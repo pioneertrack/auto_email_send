@@ -1,0 +1,19 @@
+{
+  "excel_file": "",
+  "contacts_sheet": "mercor",
+  "subjects_sheet": null,
+  "messages_sheet": "web_message",
+  "gsheet_id": "https://docs.google.com/spreadsheets/d/1XNHPFpqWRcjDzlPzf62055nYFIsi-zGUbV_SuUav3Xc/edit?gid=0#gid=0",
+  "gsheet_creds": "",
+  "nos": "337",
+  "interval": 2,
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": "587",
+  "smtp_username": "",
+  "email_from": "",
+  "sender_name": "Aaron",
+  "use_tls": true,
+  "skip_sent": true,
+  "resend_only": false,
+  "force": false
+}
